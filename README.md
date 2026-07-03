@@ -26,7 +26,7 @@ The server is built using FastAPI and processes images captured by the Android a
 
 The following diagram illustrates the complete workflow of the Smart Vision Assist backend.
 
-![System Workflow](images/workflow.png)
+![System Workflow](images/system_workflow.png)
 
 ---
 
@@ -34,7 +34,7 @@ The following diagram illustrates the complete workflow of the Smart Vision Assi
 
 The backend performs real-time object detection and relative depth estimation to provide navigation guidance for visually impaired users.
 
-![Detection Results](images/detection_results.jpg)
+![Detection Results](images/detection_results.JPG)
 ---
 
 ## Project Structure
